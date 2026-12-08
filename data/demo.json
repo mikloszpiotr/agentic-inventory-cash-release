@@ -1,0 +1,152 @@
+{
+  "currency": "USD",
+  "positions": [
+    {
+      "sku": "FILTER-A",
+      "site": "WAR",
+      "unit_cost_cents": 4600,
+      "cancel_fee_cents": 150,
+      "planned_units": 160,
+      "cancellable_unpaid_units": 50,
+      "minimum_units": 80,
+      "target_fill_bps": 9900,
+      "protected": false,
+      "demand_samples": [
+        90,
+        93,
+        95,
+        98,
+        101,
+        104,
+        108,
+        112
+      ]
+    },
+    {
+      "sku": "TUBING-B",
+      "site": "WAR",
+      "unit_cost_cents": 2800,
+      "cancel_fee_cents": 0,
+      "planned_units": 135,
+      "cancellable_unpaid_units": 80,
+      "minimum_units": 65,
+      "target_fill_bps": 9800,
+      "protected": false,
+      "demand_samples": [
+        80,
+        85,
+        89,
+        91,
+        97,
+        100,
+        104,
+        120
+      ]
+    },
+    {
+      "sku": "PACK-C",
+      "site": "LON",
+      "unit_cost_cents": 1200,
+      "cancel_fee_cents": 100,
+      "planned_units": 130,
+      "cancellable_unpaid_units": 45,
+      "minimum_units": 95,
+      "target_fill_bps": 9800,
+      "protected": false,
+      "demand_samples": [
+        60,
+        62,
+        70,
+        72,
+        76,
+        80,
+        83,
+        90
+      ]
+    },
+    {
+      "sku": "CRITICAL-D",
+      "site": "WAR",
+      "unit_cost_cents": 8900,
+      "cancel_fee_cents": 0,
+      "planned_units": 170,
+      "cancellable_unpaid_units": 70,
+      "minimum_units": 100,
+      "target_fill_bps": 9950,
+      "protected": true,
+      "demand_samples": [
+        80,
+        85,
+        90,
+        100,
+        110,
+        115,
+        119,
+        122
+      ]
+    },
+    {
+      "sku": "SENSOR-E",
+      "site": "LON",
+      "unit_cost_cents": 2100,
+      "cancel_fee_cents": 0,
+      "planned_units": 94,
+      "cancellable_unpaid_units": 20,
+      "minimum_units": 60,
+      "target_fill_bps": 9900,
+      "protected": false,
+      "demand_samples": [
+        70,
+        80,
+        90,
+        92,
+        95,
+        100,
+        108,
+        120
+      ]
+    },
+    {
+      "sku": "ADAPTER-F",
+      "site": "WAR",
+      "unit_cost_cents": 900,
+      "cancel_fee_cents": 0,
+      "planned_units": 80,
+      "cancellable_unpaid_units": 30,
+      "minimum_units": 30,
+      "target_fill_bps": 9800,
+      "protected": false,
+      "demand_samples": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sku": "VALVE-G",
+      "site": "WAR",
+      "unit_cost_cents": 1800,
+      "cancel_fee_cents": 1900,
+      "planned_units": 110,
+      "cancellable_unpaid_units": 30,
+      "minimum_units": 50,
+      "target_fill_bps": 9800,
+      "protected": false,
+      "demand_samples": [
+        60,
+        65,
+        70,
+        75,
+        80,
+        85,
+        90,
+        95
+      ]
+    }
+  ]
+}
